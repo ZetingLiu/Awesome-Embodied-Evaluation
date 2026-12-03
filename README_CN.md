@@ -284,6 +284,7 @@ Action 基准先按 **策略在哪里评测** 分组：闭环仿真、sim-to-rea
 - [awesome-vla-wam](https://github.com/DravenALG/awesome-vla-wam) —— VLA 与世界动作模型（WAM）。
 - [Awesome-World-Action-Model](https://github.com/HyperbolicCurve/Awesome-World-Action-Model) —— 动作模型相关论文、数据集与基准，包含 WAM/VLA。
 - [awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) —— VLA / VA / VLN 模型与仿真器。
+- [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) —— 机器人资源清单，含评测数据集、基准及仿真环境。
 
 ## 贡献指南
 
