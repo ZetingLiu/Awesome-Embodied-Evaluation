@@ -284,6 +284,7 @@ World-model benchmarks are grouped by **what aspect of a world model is measured
 - [awesome-vla-wam](https://github.com/DravenALG/awesome-vla-wam) — VLA and World Action Models.
 - [Awesome-World-Action-Model](https://github.com/HyperbolicCurve/Awesome-World-Action-Model) — papers, datasets, and benchmarks for action models, including WAM/VLA.
 - [awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) — VLA / VA / VLN models and simulators.
+- [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) — curated robotics references including evaluation datasets, benchmarks, and simulation environments.
 
 ## Contributing
 
